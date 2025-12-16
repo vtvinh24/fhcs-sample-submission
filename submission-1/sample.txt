@@ -1,0 +1,2 @@
+This is a sample submission for `submission-1`.
+Used for demo extraction by the sidecar.
